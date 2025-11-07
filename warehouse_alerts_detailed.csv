@@ -1,0 +1,120 @@
+item_id,item_name,zone,alert_type,severity,message,stock_level,demand
+ITEM_0002,Product_2,Zone_D,STOCKOUT_RISK,HIGH,Demand (534) exceeds stock (401) by 133 units,401,534
+ITEM_0003,Product_3,Zone_A,STOCKOUT_RISK,HIGH,Demand (456) exceeds stock (217) by 239 units,217,456
+ITEM_0004,Product_4,Zone_C,STOCKOUT_RISK,HIGH,Demand (280) exceeds stock (43) by 237 units,43,280
+ITEM_0005,Product_5,Zone_C,STOCKOUT_RISK,HIGH,Demand (220) exceeds stock (161) by 59 units,161,220
+ITEM_0006,Product_6,Zone_D,STOCKOUT_RISK,HIGH,Demand (590) exceeds stock (201) by 389 units,201,590
+ITEM_0008,Product_8,Zone_A,STOCKOUT_RISK,HIGH,Demand (574) exceeds stock (483) by 91 units,483,574
+ITEM_0015,Product_15,Zone_D,STOCKOUT_RISK,HIGH,Demand (555) exceeds stock (214) by 341 units,214,555
+ITEM_0016,Product_16,Zone_A,STOCKOUT_RISK,HIGH,Demand (397) exceeds stock (251) by 146 units,251,397
+ITEM_0017,Product_17,Zone_D,STOCKOUT_RISK,HIGH,Demand (522) exceeds stock (189) by 333 units,189,522
+ITEM_0019,Product_19,Zone_D,STOCKOUT_RISK,HIGH,Demand (239) exceeds stock (212) by 27 units,212,239
+ITEM_0020,Product_20,Zone_C,STOCKOUT_RISK,HIGH,Demand (274) exceeds stock (207) by 67 units,207,274
+ITEM_0021,Product_21,Zone_B,STOCKOUT_RISK,HIGH,Demand (434) exceeds stock (236) by 198 units,236,434
+ITEM_0022,Product_22,Zone_A,STOCKOUT_RISK,HIGH,Demand (426) exceeds stock (337) by 89 units,337,426
+ITEM_0024,Product_24,Zone_D,STOCKOUT_RISK,HIGH,Demand (308) exceeds stock (52) by 256 units,52,308
+ITEM_0025,Product_25,Zone_D,STOCKOUT_RISK,HIGH,Demand (408) exceeds stock (279) by 129 units,279,408
+ITEM_0026,Product_26,Zone_B,STOCKOUT_RISK,HIGH,Demand (505) exceeds stock (409) by 96 units,409,505
+ITEM_0027,Product_27,Zone_B,STOCKOUT_RISK,HIGH,Demand (460) exceeds stock (216) by 244 units,216,460
+ITEM_0028,Product_28,Zone_B,STOCKOUT_RISK,HIGH,Demand (367) exceeds stock (251) by 116 units,251,367
+ITEM_0029,Product_29,Zone_D,STOCKOUT_RISK,HIGH,Demand (274) exceeds stock (187) by 87 units,187,274
+ITEM_0032,Product_32,Zone_A,STOCKOUT_RISK,HIGH,Demand (521) exceeds stock (40) by 481 units,40,521
+ITEM_0033,Product_33,Zone_D,STOCKOUT_RISK,HIGH,Demand (282) exceeds stock (156) by 126 units,156,282
+ITEM_0034,Product_34,Zone_B,STOCKOUT_RISK,HIGH,Demand (162) exceeds stock (14) by 148 units,14,162
+ITEM_0035,Product_35,Zone_B,STOCKOUT_RISK,HIGH,Demand (546) exceeds stock (300) by 246 units,300,546
+ITEM_0036,Product_36,Zone_A,STOCKOUT_RISK,HIGH,Demand (491) exceeds stock (64) by 427 units,64,491
+ITEM_0038,Product_38,Zone_A,STOCKOUT_RISK,HIGH,Demand (559) exceeds stock (326) by 233 units,326,559
+ITEM_0039,Product_39,Zone_A,STOCKOUT_RISK,HIGH,Demand (435) exceeds stock (8) by 427 units,8,435
+ITEM_0040,Product_40,Zone_C,STOCKOUT_RISK,HIGH,Demand (436) exceeds stock (343) by 93 units,343,436
+ITEM_0041,Product_41,Zone_C,STOCKOUT_RISK,HIGH,Demand (162) exceeds stock (128) by 34 units,128,162
+ITEM_0043,Product_43,Zone_B,STOCKOUT_RISK,HIGH,Demand (162) exceeds stock (135) by 27 units,135,162
+ITEM_0045,Product_45,Zone_D,STOCKOUT_RISK,HIGH,Demand (269) exceeds stock (62) by 207 units,62,269
+ITEM_0046,Product_46,Zone_D,STOCKOUT_RISK,HIGH,Demand (274) exceeds stock (138) by 136 units,138,274
+ITEM_0048,Product_48,Zone_C,STOCKOUT_RISK,HIGH,Demand (452) exceeds stock (80) by 372 units,80,452
+ITEM_0051,Product_51,Zone_C,STOCKOUT_RISK,HIGH,Demand (465) exceeds stock (418) by 47 units,418,465
+ITEM_0052,Product_52,Zone_B,STOCKOUT_RISK,HIGH,Demand (296) exceeds stock (288) by 8 units,288,296
+ITEM_0053,Product_53,Zone_C,STOCKOUT_RISK,HIGH,Demand (488) exceeds stock (378) by 110 units,378,488
+ITEM_0057,Product_57,Zone_D,STOCKOUT_RISK,HIGH,Demand (450) exceeds stock (40) by 410 units,40,450
+ITEM_0058,Product_58,Zone_A,STOCKOUT_RISK,HIGH,Demand (343) exceeds stock (27) by 316 units,27,343
+ITEM_0059,Product_59,Zone_C,STOCKOUT_RISK,HIGH,Demand (329) exceeds stock (134) by 195 units,134,329
+ITEM_0060,Product_60,Zone_A,STOCKOUT_RISK,HIGH,Demand (247) exceeds stock (200) by 47 units,200,247
+ITEM_0061,Product_61,Zone_C,STOCKOUT_RISK,HIGH,Demand (560) exceeds stock (327) by 233 units,327,560
+ITEM_0064,Product_64,Zone_A,STOCKOUT_RISK,HIGH,Demand (173) exceeds stock (32) by 141 units,32,173
+ITEM_0065,Product_65,Zone_C,STOCKOUT_RISK,HIGH,Demand (236) exceeds stock (47) by 189 units,47,236
+ITEM_0067,Product_67,Zone_D,STOCKOUT_RISK,HIGH,Demand (513) exceeds stock (61) by 452 units,61,513
+ITEM_0068,Product_68,Zone_A,STOCKOUT_RISK,HIGH,Demand (398) exceeds stock (215) by 183 units,215,398
+ITEM_0069,Product_69,Zone_D,STOCKOUT_RISK,HIGH,Demand (452) exceeds stock (292) by 160 units,292,452
+ITEM_0070,Product_70,Zone_B,STOCKOUT_RISK,HIGH,Demand (395) exceeds stock (98) by 297 units,98,395
+ITEM_0071,Product_71,Zone_B,STOCKOUT_RISK,HIGH,Demand (560) exceeds stock (171) by 389 units,171,560
+ITEM_0074,Product_74,Zone_B,STOCKOUT_RISK,HIGH,Demand (538) exceeds stock (474) by 64 units,474,538
+ITEM_0075,Product_75,Zone_A,STOCKOUT_RISK,HIGH,Demand (387) exceeds stock (34) by 353 units,34,387
+ITEM_0076,Product_76,Zone_B,STOCKOUT_RISK,HIGH,Demand (522) exceeds stock (448) by 74 units,448,522
+ITEM_0078,Product_78,Zone_D,STOCKOUT_RISK,HIGH,Demand (464) exceeds stock (100) by 364 units,100,464
+ITEM_0081,Product_81,Zone_C,STOCKOUT_RISK,HIGH,Demand (193) exceeds stock (130) by 63 units,130,193
+ITEM_0082,Product_82,Zone_D,STOCKOUT_RISK,HIGH,Demand (395) exceeds stock (256) by 139 units,256,395
+ITEM_0083,Product_83,Zone_A,STOCKOUT_RISK,HIGH,Demand (51) exceeds stock (4) by 47 units,4,51
+ITEM_0084,Product_84,Zone_D,STOCKOUT_RISK,HIGH,Demand (353) exceeds stock (217) by 136 units,217,353
+ITEM_0085,Product_85,Zone_C,STOCKOUT_RISK,HIGH,Demand (303) exceeds stock (254) by 49 units,254,303
+ITEM_0086,Product_86,Zone_C,STOCKOUT_RISK,HIGH,Demand (502) exceeds stock (397) by 105 units,397,502
+ITEM_0090,Product_90,Zone_B,STOCKOUT_RISK,HIGH,Demand (282) exceeds stock (206) by 76 units,206,282
+ITEM_0091,Product_91,Zone_D,STOCKOUT_RISK,HIGH,Demand (148) exceeds stock (14) by 134 units,14,148
+ITEM_0093,Product_93,Zone_B,STOCKOUT_RISK,HIGH,Demand (180) exceeds stock (41) by 139 units,41,180
+ITEM_0094,Product_94,Zone_B,STOCKOUT_RISK,HIGH,Demand (453) exceeds stock (379) by 74 units,379,453
+ITEM_0097,Product_97,Zone_B,STOCKOUT_RISK,HIGH,Demand (169) exceeds stock (62) by 107 units,62,169
+ITEM_0098,Product_98,Zone_D,STOCKOUT_RISK,HIGH,Demand (469) exceeds stock (351) by 118 units,351,469
+ITEM_0099,Product_99,Zone_B,STOCKOUT_RISK,HIGH,Demand (471) exceeds stock (230) by 241 units,230,471
+ITEM_0004,Product_4,Zone_C,REORDER_NEEDED,MEDIUM,Stock (43) below reorder point (148),43,280
+ITEM_0024,Product_24,Zone_D,REORDER_NEEDED,MEDIUM,Stock (52) below reorder point (56),52,308
+ITEM_0032,Product_32,Zone_A,REORDER_NEEDED,MEDIUM,Stock (40) below reorder point (71),40,521
+ITEM_0034,Product_34,Zone_B,REORDER_NEEDED,MEDIUM,Stock (14) below reorder point (87),14,162
+ITEM_0036,Product_36,Zone_A,REORDER_NEEDED,MEDIUM,Stock (64) below reorder point (103),64,491
+ITEM_0039,Product_39,Zone_A,REORDER_NEEDED,MEDIUM,Stock (8) below reorder point (76),8,435
+ITEM_0043,Product_43,Zone_B,REORDER_NEEDED,MEDIUM,Stock (135) below reorder point (146),135,162
+ITEM_0045,Product_45,Zone_D,REORDER_NEEDED,MEDIUM,Stock (62) below reorder point (113),62,269
+ITEM_0046,Product_46,Zone_D,REORDER_NEEDED,MEDIUM,Stock (138) below reorder point (146),138,274
+ITEM_0048,Product_48,Zone_C,REORDER_NEEDED,MEDIUM,Stock (80) below reorder point (110),80,452
+ITEM_0057,Product_57,Zone_D,REORDER_NEEDED,MEDIUM,Stock (40) below reorder point (141),40,450
+ITEM_0058,Product_58,Zone_A,REORDER_NEEDED,MEDIUM,Stock (27) below reorder point (79),27,343
+ITEM_0059,Product_59,Zone_C,REORDER_NEEDED,MEDIUM,Stock (134) below reorder point (142),134,329
+ITEM_0064,Product_64,Zone_A,REORDER_NEEDED,MEDIUM,Stock (32) below reorder point (73),32,173
+ITEM_0065,Product_65,Zone_C,REORDER_NEEDED,MEDIUM,Stock (47) below reorder point (142),47,236
+ITEM_0067,Product_67,Zone_D,REORDER_NEEDED,MEDIUM,Stock (61) below reorder point (102),61,513
+ITEM_0070,Product_70,Zone_B,REORDER_NEEDED,MEDIUM,Stock (98) below reorder point (109),98,395
+ITEM_0075,Product_75,Zone_A,REORDER_NEEDED,MEDIUM,Stock (34) below reorder point (136),34,387
+ITEM_0083,Product_83,Zone_A,REORDER_NEEDED,MEDIUM,Stock (4) below reorder point (116),4,51
+ITEM_0091,Product_91,Zone_D,REORDER_NEEDED,MEDIUM,Stock (14) below reorder point (76),14,148
+ITEM_0093,Product_93,Zone_B,REORDER_NEEDED,MEDIUM,Stock (41) below reorder point (139),41,180
+ITEM_0097,Product_97,Zone_B,REORDER_NEEDED,MEDIUM,Stock (62) below reorder point (92),62,169
+ITEM_0001,Product_1,Zone_C,LOW_KPI,MEDIUM,KPI score (0.31) below threshold (0.5),190,145
+ITEM_0002,Product_2,Zone_D,LOW_KPI,MEDIUM,KPI score (0.37) below threshold (0.5),401,534
+ITEM_0004,Product_4,Zone_C,LOW_KPI,MEDIUM,KPI score (0.35) below threshold (0.5),43,280
+ITEM_0007,Product_7,Zone_A,LOW_KPI,MEDIUM,KPI score (0.32) below threshold (0.5),445,85
+ITEM_0010,Product_10,Zone_B,LOW_KPI,MEDIUM,KPI score (0.38) below threshold (0.5),350,292
+ITEM_0017,Product_17,Zone_D,LOW_KPI,MEDIUM,KPI score (0.42) below threshold (0.5),189,522
+ITEM_0030,Product_30,Zone_D,LOW_KPI,MEDIUM,KPI score (0.37) below threshold (0.5),379,283
+ITEM_0037,Product_37,Zone_D,LOW_KPI,MEDIUM,KPI score (0.31) below threshold (0.5),344,317
+ITEM_0039,Product_39,Zone_A,LOW_KPI,MEDIUM,KPI score (0.36) below threshold (0.5),8,435
+ITEM_0052,Product_52,Zone_B,LOW_KPI,MEDIUM,KPI score (0.36) below threshold (0.5),288,296
+ITEM_0054,Product_54,Zone_D,LOW_KPI,MEDIUM,KPI score (0.34) below threshold (0.5),260,252
+ITEM_0059,Product_59,Zone_C,LOW_KPI,MEDIUM,KPI score (0.38) below threshold (0.5),134,329
+ITEM_0060,Product_60,Zone_A,LOW_KPI,MEDIUM,KPI score (0.4) below threshold (0.5),200,247
+ITEM_0063,Product_63,Zone_A,LOW_KPI,MEDIUM,KPI score (0.37) below threshold (0.5),417,250
+ITEM_0064,Product_64,Zone_A,LOW_KPI,MEDIUM,KPI score (0.36) below threshold (0.5),32,173
+ITEM_0066,Product_66,Zone_B,LOW_KPI,MEDIUM,KPI score (0.35) below threshold (0.5),406,375
+ITEM_0069,Product_69,Zone_D,LOW_KPI,MEDIUM,KPI score (0.36) below threshold (0.5),292,452
+ITEM_0070,Product_70,Zone_B,LOW_KPI,MEDIUM,KPI score (0.36) below threshold (0.5),98,395
+ITEM_0079,Product_79,Zone_C,LOW_KPI,MEDIUM,KPI score (0.36) below threshold (0.5),430,347
+ITEM_0084,Product_84,Zone_D,LOW_KPI,MEDIUM,KPI score (0.38) below threshold (0.5),217,353
+ITEM_0086,Product_86,Zone_C,LOW_KPI,MEDIUM,KPI score (0.31) below threshold (0.5),397,502
+ITEM_0088,Product_88,Zone_A,LOW_KPI,MEDIUM,KPI score (0.34) below threshold (0.5),282,209
+ITEM_0089,Product_89,Zone_D,LOW_KPI,MEDIUM,KPI score (0.38) below threshold (0.5),392,58
+ITEM_0090,Product_90,Zone_B,LOW_KPI,MEDIUM,KPI score (0.38) below threshold (0.5),206,282
+ITEM_0098,Product_98,Zone_D,LOW_KPI,MEDIUM,KPI score (0.46) below threshold (0.5),351,469
+ITEM_0100,Product_100,Zone_A,LOW_KPI,MEDIUM,KPI score (0.31) below threshold (0.5),240,153
+ITEM_0018,Product_18,Zone_D,SLOW_MOVING,LOW,Low pick rate (7/hr) and 29 days since restock,295,280
+ITEM_0053,Product_53,Zone_C,SLOW_MOVING,LOW,Low pick rate (9/hr) and 29 days since restock,378,488
+ITEM_0059,Product_59,Zone_C,SLOW_MOVING,LOW,Low pick rate (9/hr) and 28 days since restock,134,329
+ITEM_0075,Product_75,Zone_A,SLOW_MOVING,LOW,Low pick rate (5/hr) and 29 days since restock,34,387
+ITEM_0082,Product_82,Zone_D,SLOW_MOVING,LOW,Low pick rate (9/hr) and 24 days since restock,256,395
+ITEM_0084,Product_84,Zone_D,SLOW_MOVING,LOW,Low pick rate (7/hr) and 22 days since restock,217,353
+ITEM_0098,Product_98,Zone_D,SLOW_MOVING,LOW,Low pick rate (8/hr) and 28 days since restock,351,469
