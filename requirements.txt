@@ -2,4 +2,5 @@ pandas
 numpy
 matplotlib
 paho-mqtt
+flask
 
